@@ -1,3 +1,5 @@
+# This acts as a catch-all for ingredient ideas for easy access to add to the database as desired!
+
 ### Categories & Subcategories
 * grains
     * rice
@@ -28,3 +30,48 @@
 * bitter
 * savory
 * neutral
+
+## Ingredients List
+**Note: we need to decide on a quality scale**
+* White Bread: bread, neutral
+* Rye Bread: bread, neutral
+* White Rice: rice, neutral
+* Brown Rice: rice, neutral
+* Kale: greens, bitter
+* Spinach: greens, bitter
+* Chicken: meats, savory
+* Beef: meats, savory
+* Tofu: proteins, neutral
+* Black Beans: beans, savory
+* Azuki Beans: beans, sweet
+* White Potato: root veg, savory
+* Sweet Potato: root veg, sweet
+* Broccoli: vegetables, savory
+* Garlic: spices/seasonings, savory
+* Coriander: spices/seasonings, savory
+* Cilantro: herbs, neutral
+* Basil: herbs, neutral
+* Dill: herbs, savory
+* White Sugar: sugars, sweet
+* Brown Sugar: sugars, sweet
+* Coconut Sugar: sugars, sweet
+* Spring Water: liquids, neutral
+* Bottled Water: liquids, neutral
+* Soybean Oil: oils, neutral
+* Olive Oil: oils, savory
+* Coconut Oil: oils, sweet
+* Vegetable Broth: broths, savory
+* Chicken Broth: broths, savory
+* Bone Broth: broths, savory
+* Dairy Milk: milks, neutral
+* Almond Milk: milks, neutral
+* Soy Milk: milks, neutral
+* Sweetened Condensed Milk: milks, sweet
+* Coconut Milk: milks, sweet
+* Hot Sauce: liquids, spicy
+* Strawberry: berries, sweet
+* Lemon: citrus, sour
+* Pear: fruits, sweet
+* Persimmon: fruits, neutral
+* Beer: liquids, bitter
+* White Wine: liquids, sweet
