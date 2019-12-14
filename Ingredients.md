@@ -75,3 +75,9 @@
 * Persimmon: fruits, neutral
 * Beer: liquids, bitter
 * White Wine: liquids, sweet
+
+### Rarity
+
+Tentative plan for handing out random items with rarity:
+
+Choose a random number between 1 and max of the ID column in Quality table of the database. Then choose a random ingredient whose quality is less than or equal to the random number.
