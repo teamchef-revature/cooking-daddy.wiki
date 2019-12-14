@@ -76,7 +76,7 @@
 * Beer: liquids, bitter
 * White Wine: liquids, sweet
 
-### Rarity
+## Rarity
 
 Tentative plan for handing out random items with rarity:
 
